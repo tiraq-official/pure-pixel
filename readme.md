@@ -1,19 +1,19 @@
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;icon.svg&quot; width=&quot;72&quot; alt=&quot;Pure Pixel icon&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="icon.svg" width="72" alt="Pure Pixel icon" />
+</p>
 
-&lt;h1 align=&quot;center&quot;&gt;Pure Pixel&lt;/h1&gt;
+<h1 align="center">Pure Pixel</h1>
 
-&lt;p align=&quot;center&quot;&gt;
-  A clean Pixel-style 2×2 overlapping digital watch face for the &lt;strong&gt;CMF Watch Pro 2&lt;/strong&gt;, built in Rust for &lt;a href=&quot;https://github.com/fmctools/apps&quot;&gt;FMC App Loader&lt;/a&gt;.
-&lt;/p&gt;
+<p align="center">
+  A clean Pixel-style 2×2 overlapping digital watch face for the <strong>CMF Watch Pro 2</strong>, built in Rust for <a href="https://github.com/fmctools/apps">FMC App Loader</a>.
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;shots/main.png&quot; width=&quot;180&quot; alt=&quot;Default Warm Taupe&quot; /&gt;
-  &lt;img src=&quot;shots/aod.png&quot; width=&quot;180&quot; alt=&quot;Outlined Always-On Display&quot; /&gt;
-  &lt;img src=&quot;shots/color_picker.png&quot; width=&quot;180&quot; alt=&quot;Color Palette Picker&quot; /&gt;
-  &lt;img src=&quot;shots/lavender_night.png&quot; width=&quot;180&quot; alt=&quot;Lavender Night Weather&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="shots/main.png" width="180" alt="Default Warm Taupe" />
+  <img src="shots/aod.png" width="180" alt="Outlined Always-On Display" />
+  <img src="shots/color_picker.png" width="180" alt="Color Palette Picker" />
+  <img src="shots/lavender_night.png" width="180" alt="Lavender Night Weather" />
+</p>
 
 ## Features
 
